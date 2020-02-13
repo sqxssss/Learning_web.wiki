@@ -1,2 +1,2 @@
 # Welcome to the web playground
-Inspired by LFYsec
+Inspired by [@LFYSec](https://github.com/LFYSec)
