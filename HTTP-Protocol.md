@@ -1,6 +1,6 @@
 # (。・・)ノ蒻姬的学习笔记之HTTP协议
 
-
+![HTTP](https://dev.opera.com/articles/http-basic-introduction/communication.png)
 ## 啥是HTTP(⊙o⊙)？
 - HTTP即超文本传输协议 **H**yper**T**ext **T**ransfer **P**rotocol
 
@@ -91,6 +91,7 @@ HTTP是一种不保存状态,即无状态(stateless)协议。HTTP协议 自身�
 ### CONNECT
 HTTP/1.1协议中预留给能够将连接改为管道方式的代理服务器。通常用于SSL加密服务器的链接（经由非加密的HTTP代理服务器）。
 
+![request](https://dev.opera.com/articles/http-basic-introduction/request-response.jpg)
 # 注意：区分大小写
 - 当某个请求所针对的资源不支持对应的请求方法的时候，服务器应当返回状态码405（Method Not Allowed），当服务器不认识或者不支持对应的请求方法的时候，应当返回状态码501（Not Implemented）
 
