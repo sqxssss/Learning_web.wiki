@@ -171,3 +171,6 @@ print(pickle_data)
 
 ![WinHex](https://s2.ax1x.com/2020/03/10/8CD1jx.jpg)
 于是把这12个字符b64一下得到flag
+-----------------------------------
+下午更新FMKQ解法
+***
