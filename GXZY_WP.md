@@ -150,3 +150,24 @@ s=b'''c__main__\nsecret\np0\n0g0\n(}(S'name'\nI1\ndtbg0\n(}(S'category'\nI1\ndtb
 pickle_data = base64.b64encode(s).decode()
 print(pickle_data)
 ```
+## Misc之隐藏信息
+![QRcode0](https://s2.ax1x.com/2020/03/10/8CBVFH.png)
+把三个定位点p上去
+![QR1](https://s2.ax1x.com/2020/03/10/8CBYfs.png)
+扫描后没得到解压密码，很难受还被出题人嘲讽了一番
+![伪加密](https://s2.ax1x.com/2020/03/10/8CBD7F.png)
+是个伪加密2333
+打开隐藏信息
+听了一下午，果断向精通信号与系统的学长求助
+![FFT处理DTMF](https://s2.ax1x.com/2020/03/10/8CB7hd.png)
+最终电话号码187485618521
+前面一段5个，后面一段7个字母
+
+然后交flag
+
+不对啊，很难受
+
+回去WinHex二维码
+
+![WinHex](https://s2.ax1x.com/2020/03/10/8CD1jx.jpg)
+于是把这12个字符b64一下得到flag
